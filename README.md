@@ -31,6 +31,7 @@ A production-ready Subscription Management API built with Node.js, Express, Mong
 
 ## Project Structure
 
+```
 subscription-automation-api/
 ├── app.js
 ├── config/
@@ -43,6 +44,7 @@ subscription-automation-api/
 ├── eslint.config.js
 ├── package.json
 └── README.md
+```
 
 ---
 
@@ -146,11 +148,13 @@ Email notifications are triggered based on subscription renewal dates.
 
 You can find API test screenshots and email reminder previews in the /screenshots directory.
 
+```
 screenshots/
 ├── postman-auth.png
 ├── postman-rate-limiting.png
 ├── postman-subscriptions.png
 ├── email-reminder.png
+```
 
 ---
 
@@ -170,10 +174,4 @@ screenshots/
 - Webhook support
 - Dockerization
 - Swagger / OpenAPI documentation
-
----
-
-## Author
-
-GitHub: https://github.com/theganeshgautam 
 
